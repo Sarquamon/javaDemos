@@ -23,13 +23,6 @@ public class ThreadsDemoController {
         this.threadsDemoService = threadsDemoService;
     }
 
-    @GetMapping("/health")
-    public ResponseEntity<Object> health() {
-        HashMap<String, String> responseBody = new HashMap<>();
-        responseBody.put("message", "healthy");
-        return new ResponseEntity<Object>(responseBody, HttpStatus.OK);
-    }
-
     @GetMapping("/startThreadsDemo")
     public ResponseEntity<Object> startThreadsDemo() {
         return threadsDemoService.startThreadsDemo();
